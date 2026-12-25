@@ -22,7 +22,7 @@ class child(rashi,bhumi):
         print(f"the salary is {self.salary}")
 
 
-emp=child("Bhumika","Microsoft",1200000)
+emp=child("Bhumika","Microsoft","1200000")
 
 emp.show()
 emp.com()
