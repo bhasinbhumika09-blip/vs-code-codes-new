@@ -22,3 +22,14 @@ class child(rashi):
     
     def salarry(self):
         print(f"the salary is {self.salary}")
+
+a=rashi()
+a.name()
+a.company()
+
+print("\n")
+
+b=child()
+b.name()
+b.salary()
+b.company()
