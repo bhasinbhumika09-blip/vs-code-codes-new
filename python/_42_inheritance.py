@@ -1,19 +1,23 @@
 # multiple inheritance
 
 class bhumi():
-    self.name=name
+    def __init__(self, name):
+        self.name = name
     def show(self):
-        print(f"the name is {name}")
+        print(f"the name is {self.name}")
 
 class rashi():
-    self.companyy=companyy
+    def __init__(self, company):
+        self.company = company
     def company(self):
-        print(f"the company is {companyy}")
+        print(f"the company is {self.companyy}")
 
-class child(bhumika,bhumi):
-    self.salary=salary
+class child(rashi,bhumi):
+    def __init__(self, salary):
+            self.salary = salary
+    
     def salarry(self):
-        print(f"the salary is {salary}")
+        print(f"the salary is {self.salary}")
 
 
 emp=child("Bhumika","Microsoft",1200000)
