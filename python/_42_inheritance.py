@@ -9,7 +9,7 @@ class bhumi():
 class rashi():
     def __init__(self, company):
         self.company = company
-    def company(self):
+    def com(self):
         print(f"the company is {self.company}")
 
 class child(rashi,bhumi):
@@ -25,7 +25,7 @@ class child(rashi,bhumi):
 emp=child("Bhumika","Microsoft",1200000)
 
 emp.show()
-emp.company()
+emp.com()
 emp.salary()
 
 
