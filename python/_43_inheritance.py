@@ -5,7 +5,7 @@ class bhumi():
         print(f"the name is {self.name}")
 
 class child(bhumi):
-    def __init__(self,name,company, salary):
+    def __init__(self,name, salary):
             self.name = name
             self.salary = salary
     
