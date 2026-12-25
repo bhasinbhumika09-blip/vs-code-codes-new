@@ -26,7 +26,7 @@ emp=child("Bhumika","Microsoft","1200000")
 
 emp.show()
 emp.com()
-emp.salary()
+emp.salarry()
 
 
 
