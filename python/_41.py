@@ -9,17 +9,17 @@
 n=int(input("number of elements in array:"))
 i=0
 arr=[]
-for i in range (1,n):
+for i in range (1,n+1):
     if(i%5==0 and i%3==0):
-        a=FizzBuzz
+        a="FizzBuzz"
         arr.append(str(a))
     elif(i%3==0):
-        b=Fizz
+        b="Fizz"
         arr.append(str(b))
     elif(i%5==0):
-        c=Buzz
+        c="Buzz"
         arr.append(str(c))
     else:
         arr.append(str(i))
-
-print(arr())
+        
+print(arr)
