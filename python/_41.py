@@ -12,14 +12,14 @@ arr=[]
 for i in range (1,n):
     if(i%5==0 and i%3==0):
         a=FizzBuzz
-        arr.append(a)
+        arr.append(str(a))
     elif(i%3==0):
-        a=Fizz
-        arr.append(a)
+        b=Fizz
+        arr.append(str(b))
     elif(i%5==0):
-        a=Buzz
-        arr.append(a)
+        c=Buzz
+        arr.append(str(c))
     else:
-        arr.append(i)
+        arr.append(str(i))
 
 print(arr())
