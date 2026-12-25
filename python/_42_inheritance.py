@@ -14,6 +14,8 @@ class rashi():
 
 class child(rashi,bhumi):
     def __init__(self,name,company, salary):
+            self.name = name
+            self.company = company
             self.salary = salary
     
     def salarry(self):
