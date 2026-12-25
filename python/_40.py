@@ -1,17 +1,18 @@
 class calculator():
-    def __init__(self):
+    def __init__():
         print("the calculator calculates:")
 
-    def square(n):
+    def square(self):
         print(n*n)
 
-    def cube(n):
+    def cube(self):
         print(n*n*n)
 
-    def squareroot(n):
+    def squareroot(self):
             print(n**0.5)
 
 a=calculator()
-a.square(7)
-a.cube(7)
-a.squareroot(4)
+a.square=7
+a.cube=7
+a.squareroot=4
+print(a)
