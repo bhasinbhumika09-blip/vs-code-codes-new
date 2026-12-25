@@ -31,5 +31,5 @@ print("\n")
 
 b=child()
 b.name()
-b.salary()
+b.salarry()
 b.company()
