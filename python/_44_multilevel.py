@@ -16,7 +16,7 @@ class rashi(bhumi):
 
 class child(rashi):
     def __init__(self,name,company, salary):
-            super().__init__()
+            
             self.name = name
             self.company = company
             self.salary = salary
