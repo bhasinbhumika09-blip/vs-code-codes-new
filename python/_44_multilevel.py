@@ -25,11 +25,11 @@ class child(rashi):
 
 a=rashi()
 a.name()
-a.company()
+a.com()
 
 print("\n")
 
 b=child()
 b.name()
 b.salarry()
-b.company()
+b.com()
