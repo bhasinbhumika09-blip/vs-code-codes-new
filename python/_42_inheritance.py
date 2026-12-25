@@ -10,7 +10,7 @@ class rashi():
     def __init__(self, company):
         self.company = company
     def company(self):
-        print(f"the company is {self.companyy}")
+        print(f"the company is {self.company}")
 
 class child(rashi,bhumi):
     def __init__(self,name,company, salary):
