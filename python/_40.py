@@ -1,5 +1,6 @@
 class calculator():
     def __init__(self,n):
+        self.n=n
         print("the calculator calculates:")
 
     def square(self):
@@ -10,8 +11,8 @@ class calculator():
 
     def squareroot(self):
             print(f"{self.n**0.5}")
-
-a=calculator(4)
+n=int(input("enter any number:"))
+a=calculator(n)
 a.square()
 a.cube()
 a.squareroot()
