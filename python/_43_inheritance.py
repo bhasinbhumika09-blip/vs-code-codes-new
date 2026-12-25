@@ -15,3 +15,5 @@ class child(bhumi):
 a=child("bhumika","300000")
 a.show()
 a.salarry()
+
+                    
