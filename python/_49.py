@@ -4,7 +4,7 @@
 # Output: true
 # Explanation: 121 reads as 121 from left to right and from right to left.
 
-a=int(input("Enter any number:"))
+a=input("Enter any number:")
 
 for i in range (0,len(str(a))):
     if(int(str(a))==int(str(a))-int(str(a))+1):
