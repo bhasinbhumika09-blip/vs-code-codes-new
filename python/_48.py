@@ -18,4 +18,4 @@ for i in range (0,len(nums)):
             a=a+1
         else:
             print("not all digits are even")
-            
+print(a)
