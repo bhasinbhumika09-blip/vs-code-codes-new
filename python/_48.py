@@ -13,9 +13,9 @@
 nums = [12,345,2,6,7896]
 a=0
 for i in range (0,len(nums)):
-    for j in range (0,len(str(nums[i]))):
-        if (int(str(nums[i][j])))%2==0:
-            a=a+1
-        else:
-            print("not all digits are even")
+    if (int(str(nums[i])))%2==0:
+        a=a+1
+    else:
+        print("not all digits are even")
 print(a)
+
