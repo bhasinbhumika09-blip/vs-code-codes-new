@@ -7,7 +7,7 @@
 a=int(input("Enter any number:"))
 
 for i in range (0,len(str(a))):
-    if(int(str(a))==int(str(a[len(str(a))]-1)-int(str(a[i])+1))):
+    if(int(str(a))==int(str(a))-int(str(a))+1):
         print("true")
 
     else:
