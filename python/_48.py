@@ -10,3 +10,4 @@
 # 7896 contains 4 digits (even number of digits). 
 # Therefore only 12 and 7896 contain an even number of digits.
 
+nums = [12,345,2,6,7896]
