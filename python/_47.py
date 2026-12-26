@@ -13,7 +13,7 @@
 # X++: X is incremented by 1, X =  0 + 1 =  1.
 
 
-operations = ["--X","X++","X++"]
+operations = ["++X","++X","X++"]
 X=0
 for i in range (0,len(operations)):
     if(operations[i]=="++X" or operations[i]=="X++" ) :
