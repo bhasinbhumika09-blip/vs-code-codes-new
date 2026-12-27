@@ -9,9 +9,15 @@ x=121
 a=str(x)
 n=len(a)
 i=0
+arr=[]
+b="true"
 for i in range (0,n):
     if(a[i]==a[n-i-1]):
-        print("true")
+        b="true"
+        arr.append(b)
 
     else:
-        print("false")
+        b="flase"
+        arr.append(b)
+
+print(arr)
