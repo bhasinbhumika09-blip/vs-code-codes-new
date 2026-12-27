@@ -5,19 +5,18 @@
 # Explanation: 121 reads as 121 from left to right and from right to left.
 
 
-x=121
-a=str(x)
-n=len(a)
-i=0
-arr=[]
-b="true"
-for i in range (0,n):
-    if(a[i]==a[n-i-1]):
-        b="true"
-        arr.append(b)
 
+
+
+a=12323
+c=str(a)
+b=c[::-1]
+
+n=len(c)
+for i in range(0,n):
+    if(c==b):
+        print("true")
+        break
     else:
-        b="flase"
-        arr.append(b)
-
-print(arr)
+        print("false")
+        break
