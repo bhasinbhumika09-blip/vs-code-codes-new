@@ -10,7 +10,7 @@ a=str(x)
 n=len(a)
 i=0
 for i in range (0,n):
-    if(a[i]==a[n-i+1]):
+    if(a[i]==a[n-i-1]):
         print("true")
 
     else:
