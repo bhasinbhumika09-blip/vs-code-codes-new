@@ -10,22 +10,4 @@
 # - Kid 3, they will have 5 + 3 = 8 candies, which is the greatest among the kids.
 # - Kid 4, they will have 1 + 3 = 4 candies, which is not the greatest among the kids.
 # - Kid 5, they will have 3 + 3 = 6 candies, which is the greatest among the kids.
-
-candies = [2,3,5,1,3]
-n=len(candies)
-extraCandies = 3
-arr=[]
-b=0
-for i in range(0,n):
-    b=candies[i]+extraCandies
-    arr.append(b)
-
-print(arr)
-
-c=min(arr)
-g=len(arr)
-for i in range (0,g):
-    if (arr[i]==c):
-        print("false") 
-    if(arr[i]!=c):
-        print("true")
+c
