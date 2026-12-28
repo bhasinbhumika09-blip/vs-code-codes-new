@@ -18,9 +18,9 @@
 
 command = "G()(al)"
 dict={
-    G:"G",
-    (): "o",
-    (al) :"al",
+    "G":"G",
+    "()": "o",
+    "(al)" :"al",
 }
 
 result={}
