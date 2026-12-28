@@ -13,7 +13,7 @@
 
 candies=[4,2,1,1,2]
 n=len(candies)
-extraCandies = 3
+extraCandies = 1
 arr=[]
 b=0
 for i in range(0,n):
