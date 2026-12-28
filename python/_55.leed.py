@@ -11,3 +11,4 @@
 # - Kid 4, they will have 1 + 3 = 4 candies, which is not the greatest among the kids.
 # - Kid 5, they will have 3 + 3 = 6 candies, which is the greatest among the kids.
 
+candies = [2,3,5,1,3]
