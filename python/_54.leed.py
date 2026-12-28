@@ -24,7 +24,7 @@ dict={
 }
 
 result={}
-for i in range (o,len(command)):
+for i in range (0,len(command)):
     result+=dict[i]
 
 
