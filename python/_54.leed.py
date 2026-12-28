@@ -29,5 +29,5 @@ for i in range (o,len(command)):
 
 
 
-print(command)
+print(result)
 
