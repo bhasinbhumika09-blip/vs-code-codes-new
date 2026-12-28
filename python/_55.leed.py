@@ -23,9 +23,9 @@ for i in range(0,n):
 print(arr)
 
 c=min(arr)
-
-for i in range (0,n):
+g=len(arr)
+for i in range (0,g):
     if (arr[i]==c):
         print("false") 
-    else:
+    if(arr[i]!=c):
         print("true")
