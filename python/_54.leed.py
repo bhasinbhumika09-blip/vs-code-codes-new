@@ -10,3 +10,5 @@
 # Explanation: Each pair in the array are good.
 
 
+nums = [1,2,3,1,1,3]
+
