@@ -8,3 +8,12 @@
 # Since 2 has only one digit, return it.
 
 
+num=38
+b=0
+c=[]
+a=str(num)
+for i in range (0,len(a)):
+    b=sum(a[i])
+    c.append(b)
+
+print (c)
