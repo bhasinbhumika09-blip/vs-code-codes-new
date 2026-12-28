@@ -28,11 +28,10 @@ f=False
 t=True
 h=[]
 for i in range (0,g):
-    if (arr[i]==c or arr[i]==c+1):
+    if (arr[i]==c):
          h.append(f)
-         continue
+   
     if(arr[i]!=c):
         h.append(t)
 
 print(h)
-# true,false,false,false,false]
