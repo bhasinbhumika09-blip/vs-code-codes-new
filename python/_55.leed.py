@@ -15,8 +15,19 @@ candies = [2,3,5,1,3]
 n=len(candies)
 extraCandies = 3
 arr=[]
-
+b=0
 for i in range(0,n):
-    b=a[i]+extraCandies
+    b=candies[i]+extraCandies
     arr.append(b)
+
+print(arr)
+
+for i in range (0,len(arr)-1):
+    for j in range (1,len(arr)):
+        if(arr[i]<=arr[j]):
+            arr[i]=arr[j]
+
+print(arr)
+
+
 
