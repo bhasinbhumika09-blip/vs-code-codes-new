@@ -20,7 +20,7 @@ command = "G()(al)"
 
 for i in range (0,len(command)):
     if(command[i]=="(" and command[i+1]==")"):
-        command[i]
-        command[i+1]="o"
+    
+        print(command(0,i)+"o"+command(i+2,len(command)))
+        
 
-print(command)
