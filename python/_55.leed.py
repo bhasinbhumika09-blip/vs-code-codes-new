@@ -28,9 +28,9 @@ f=False
 t=True
 h=[]
 for i in range (0,g):
-    if (arr[i]==c):
-         h.append(f)
-   
+    if (arr[i]==c or arr[i]==c+1 or arr[i]==c+2):
+        h.append(f)
+        continue
     if(arr[i]!=c):
         h.append(t)
 
