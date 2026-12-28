@@ -2,12 +2,18 @@
 # You must not use any built-in exponent function or operator.
 # For example, do not use pow(x, 0.5) in c++ or x ** 0.5 in python.
 
-x=4
+x=8
 
-a=4**(0.5)
-c=int(a)
+# a=4**(0.5)
 
-if (a==a and a==c):
-    print(int(a))
+i=0
+for i in range (1,x):
+    if(i*i==x):
+        print("value of i is:",i)
+
+c=int(i)
+
+if (i==i and i==c):
+    print("square root is:",i)
 else:
-    print(c)
+    print("round off to prev integer root is:",c)
