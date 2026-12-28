@@ -17,10 +17,11 @@
 
 
 command = "G()(al)"
+dict={
+    G:"G",
+    (): "o",
+    (al) :"al",
+}
 
-for i in range (0,len(command)):
-    if(command[i]=="(" and command[i+1]==")"):
-    
-        print(command(0,i)+"o"+command(i+2,len(command)))
-        
+print(command)
 
