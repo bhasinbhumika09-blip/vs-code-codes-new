@@ -1,33 +1,12 @@
-# You own a Goal Parser that can interpret a string command. The command consists of an alphabet of "G", "()" and/or "(al)" in some order. The Goal Parser will interpret "G" as the string "G", "()" as the string "o", and "(al)" as the string "al". The interpreted strings are then concatenated in the original order.
-# Given the string command, return the Goal Parser's interpretation of command.
+# Given an array of integers nums, return the number of good pairs.
+# A pair (i, j) is called good if nums[i] == nums[j] and i < j.
 # Example 1:
-# Input: command = "G()(al)"
-# Output: "Goal"
-# Explanation: The Goal Parser interprets the command as follows:
-# G -> G
-# () -> o
-# (al) -> al
-# The final concatenated result is "Goal".
+# Input: nums = [1,2,3,1,1,3]
+# Output: 4
+# Explanation: There are 4 good pairs (0,3), (0,4), (3,4), (2,5) 0-indexed.
 # Example 2:
-# Input: command = "G()()()()(al)"
-# Output: "Gooooal"
-# Example 3:
-# Input: command = "(al)G(al)()()G"
-# Output: "alGalooG"
+# Input: nums = [1,1,1,1]
+# Output: 6
+# Explanation: Each pair in the array are good.
 
-
-command = "G()(al)"
-dict={
-    "G":"G",
-    "()": "o",
-    "(al)" :"al",
-}
-
-result={}
-for i in range (0,len(command)):
-    result+=dict[i]
-
-
-
-print(result)
 
