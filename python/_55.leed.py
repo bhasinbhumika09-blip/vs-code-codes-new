@@ -10,4 +10,27 @@
 # - Kid 3, they will have 5 + 3 = 8 candies, which is the greatest among the kids.
 # - Kid 4, they will have 1 + 3 = 4 candies, which is not the greatest among the kids.
 # - Kid 5, they will have 3 + 3 = 6 candies, which is the greatest among the kids.
-c
+
+candies=[4,2,1,1,2]
+n=len(candies)
+extraCandies = 3
+arr=[]
+b=0
+for i in range(0,n):
+    b=candies[i]+extraCandies
+    arr.append(b)
+
+print(arr)
+
+c=min(arr)
+g=len(arr)
+f=False
+t=True
+h=[]
+for i in range (0,g):
+    if (arr[i]==c):
+         h.append(f)
+    if(arr[i]!=c):
+        h.append(t)
+
+print(h)
