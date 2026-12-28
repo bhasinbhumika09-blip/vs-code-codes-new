@@ -23,9 +23,9 @@ for i in range(0,n):
 print(arr)
 
 c=min(arr)
-print
+
 for i in range (0,n):
-    if (a[i]==c):
+    if (arr[i]==c):
         print("false") 
     else:
         print("true")
