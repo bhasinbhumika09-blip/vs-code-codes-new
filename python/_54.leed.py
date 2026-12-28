@@ -23,5 +23,11 @@ dict={
     (al) :"al",
 }
 
+result={}
+for i in range (o,len(command)):
+    result+=dict[i]
+
+
+
 print(command)
 
