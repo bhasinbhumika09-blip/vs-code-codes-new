@@ -1,22 +1,23 @@
-# Given a non-negative integer x, return the square root of x rounded down to the nearest integer. The returned integer should be non-negative as well.
-# You must not use any built-in exponent function or operator.
-# For example, do not use pow(x, 0.5) in c++ or x ** 0.5 in python.
+# Given an integer num, return the number of digits in num that divide num.
+# An integer val divides nums if nums % val == 0.
+# Example 1:
+# Input: num = 7
+# Output: 1
+# Explanation: 7 divides itself, hence the answer is 1.
+# Example 2:
+# Input: num = 121
+# Output: 2
+# Explanation: 121 is divisible by 1, but not 2. Since 1 occurs twice as a digit, we return 2.
+# Example 3:
+# Input: num = 1248
+# Output: 4
+# Explanation: 1248 is divisible by all of its digits, hence the answer is 4.
 
+num=7
+a=str(num)
+b=0
+for i in range (0,len(a)):
+    if(num%(int(a[i]))==0):
+        b=b+1
 
-
-# a=4**(0.5)
-x=8
-i=0
-for i in range (1,x):
-    if(i*i==x):
-        print("value of i is:",i)
-
-    else:
-        print("invalid")
-
-# c=int(i)
-
-# if (i==i and i==c):
-#     print("square root is:",i)
-# else:
-#     print("round off to prev integer root is:",c)
+print(b)
