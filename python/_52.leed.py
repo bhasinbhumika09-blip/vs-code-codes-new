@@ -13,7 +13,7 @@ b=0
 c=[]
 a=str(num)
 for i in range (0,len(a)):
-    b=sum(a[i])
+    b = a[i]+b
     c.append(b)
 
-print (c)
+print(c)
