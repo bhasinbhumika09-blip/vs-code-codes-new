@@ -14,4 +14,9 @@
 candies = [2,3,5,1,3]
 n=len(candies)
 extraCandies = 3
+arr=[]
+
+for i in range(0,n):
+    b=a[i]+extraCandies
+    arr.append(b)
 
