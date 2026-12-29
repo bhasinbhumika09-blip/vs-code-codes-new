@@ -20,9 +20,10 @@ for i in range(0,n):
     for j in range(0,m):
         if(arr[j]>=candies[i]):
             h.append(t)
-            break
+            pass
         if(arr[j]<candies[i]):
             h.append(f)
+            
 
 print(candies)
 print(arr)
