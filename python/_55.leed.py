@@ -17,12 +17,11 @@ f=False
 t=True
 h=[]
 for i in range(0,n):
-    for j in range(0,m):
-        if(arr[j]>=candies[i]):
-            h.append(t)
-            pass
-        if(arr[j]<candies[i]):
-            h.append(f)
+    if(arr[i]>=candies[i]):
+        h.append(t)
+       
+    else:
+        h.append(f)
             
 
 print(candies)
