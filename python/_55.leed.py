@@ -20,18 +20,9 @@ for i in range(0,n):
     b=candies[i]+extraCandies
     arr.append(b)
 
-print(arr)
+m=len(arr)
 
-c=min(arr)
-g=len(arr)
-f=False
-t=True
-h=[]
-for i in range (0,g):
-    if (arr[i]==c):
-         h.append(f)
-   
-    if(arr[i]!=c):
-        h.append(t)
-
-print(h)
+for i in range(0,n):
+    for j in range(0,m):
+        if(arr[j]>=candies[i]):
+            
