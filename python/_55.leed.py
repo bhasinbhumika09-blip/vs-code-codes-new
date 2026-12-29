@@ -11,7 +11,7 @@ m=len(arr)
 f=False
 t=True
 h=[]
-for i in range(0,n-1):
+for i in range(0,n):
     if(arr[i+1]>=candies[i]):
         h.append(t)
        
@@ -24,3 +24,24 @@ print(arr)
 
 print(h) 
 
+
+candies = [4, 2, 1, 1, 2]
+extraCandies = 1
+
+n = len(candies)
+arr = []
+h = []
+
+maximum = max(candies)
+
+for i in range(0, n):
+    b = candies[i] + extraCandies
+    arr.append(b)
+
+for i in range(0, n):
+    if arr[i] >= maximum:
+        h.append(True)
+    else:
+        h.append(False)
+
+print(h)
