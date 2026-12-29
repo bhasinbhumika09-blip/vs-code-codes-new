@@ -16,8 +16,8 @@ m=len(arr)
 f=False
 t=True
 h=[]
-for i in range(0,n):
-    if(arr[i]>=candies[i]):
+for i in range(0,n-1):
+    if(arr[i+1]>=candies[i]):
         h.append(t)
        
     else:
