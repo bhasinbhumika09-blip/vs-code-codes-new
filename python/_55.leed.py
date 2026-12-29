@@ -1,47 +1,17 @@
-candies=[4,2,1,1,2]
-n=len(candies)
-extraCandies = 1
-arr=[]
-b=0
-for i in range(0,n):
-    b=candies[i]+extraCandies
-    arr.append(b)
+# Given a non-empty array of integers nums, every element appears twice except for one. Find that single one.
+# You must implement a solution with a linear runtime complexity and use only constant extra space.
+# Example 1:
+# Input: nums = [2,2,1]
+# Output: 1
 
-m=len(arr)
-f=False
-t=True
-h=[]
-for i in range(0,n):
-    if(arr[i+1]>=candies[i]):
-        h.append(t)
-       
-    else:
-        h.append(f)
+nums = [2,2,1]
+
+n=len(nums)
+for i in range (0,n-1):
+    for j in range (1,n):
+        if(nums[i]==nums[j]):
+            continue
+        else:
+            if(nums[i]!=nums[j]):
+                print(nums[i])
             
-
-print(candies)
-print(arr)
-
-print(h) 
-
-
-# candies = [4, 2, 1, 1, 2]
-# extraCandies = 1
-
-# n = len(candies)
-# arr = []
-# h = []
-
-# maximum = max(candies)
-
-# for i in range(0, n):
-#     b = candies[i] + extraCandies
-#     arr.append(b)
-
-# for i in range(0, n):
-#     if arr[i] >= maximum:
-#         h.append(True)
-#     else:
-#         h.append(False)
-
-# print(h)
