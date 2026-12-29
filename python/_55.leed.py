@@ -25,23 +25,23 @@ print(arr)
 print(h) 
 
 
-candies = [4, 2, 1, 1, 2]
-extraCandies = 1
+# candies = [4, 2, 1, 1, 2]
+# extraCandies = 1
 
-n = len(candies)
-arr = []
-h = []
+# n = len(candies)
+# arr = []
+# h = []
 
-maximum = max(candies)
+# maximum = max(candies)
 
-for i in range(0, n):
-    b = candies[i] + extraCandies
-    arr.append(b)
+# for i in range(0, n):
+#     b = candies[i] + extraCandies
+#     arr.append(b)
 
-for i in range(0, n):
-    if arr[i] >= maximum:
-        h.append(True)
-    else:
-        h.append(False)
+# for i in range(0, n):
+#     if arr[i] >= maximum:
+#         h.append(True)
+#     else:
+#         h.append(False)
 
-print(h)
+# print(h)
