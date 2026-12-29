@@ -21,9 +21,30 @@ for i in range(0,n):
     arr.append(b)
 
 m=len(arr)
-
+f=False
+t=True
+h=[]
 for i in range(0,n):
     for j in range(0,m):
         if(arr[j]>=candies[i]):
-            print(True)
+            h.append(f)
             continue
+        if(arr[i]!=c):
+            h.append(t)
+
+print(h) 
+
+
+#  c=min(arr)
+#         g=len(arr)
+#         f=False
+#         t=True
+#         h=[]
+#         for i in range (0,g):
+#             if (arr[i]==c or arr[i]==c+1 or arr[i]==c+2):
+#                 h.append(f)
+#                 continue
+#             if(arr[i]!=c):
+#                 h.append(t)
+
+#         return h
