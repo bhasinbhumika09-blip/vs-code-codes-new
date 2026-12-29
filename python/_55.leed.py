@@ -25,4 +25,5 @@ m=len(arr)
 for i in range(0,n):
     for j in range(0,m):
         if(arr[j]>=candies[i]):
-            
+            print(True)
+            continue
