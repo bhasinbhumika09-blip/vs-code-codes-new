@@ -17,7 +17,7 @@ else:
             digits[i]=0
             carry=1
             digits[n-1-i]=digits[n-1-i]+carry
-     
+            
             
 
 # fun(digits)
