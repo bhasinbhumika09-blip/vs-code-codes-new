@@ -8,14 +8,14 @@ if(digits[n-1]!=9):
    
 
 else:
-    for i in range (n-1,-2,-1):
+    for i in range (n-1,-1,-1):
         if(digits[i]==9):
             digits[i]=digits[i]+1+carry
 
         if (digits[i]==10):
             carry=1
             digits[i]=0
-            
+
 
 
 print(digits)
