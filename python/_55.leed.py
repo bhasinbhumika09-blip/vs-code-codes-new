@@ -3,8 +3,8 @@
 
 # digits = [9,9,9,9]
 # digits = [4,3,2,1]
-# digits = [1,2,3]
-digits = [9]
+digits = [1,2,3]
+# digits = [9]
 n=len(digits)
 
 def fun(digits):
