@@ -1,4 +1,4 @@
-digits = [9,9,9,9]
+digits = [8,9,9,9]
 # digits = [9]
 n=len(digits)
 carry=0
@@ -21,6 +21,10 @@ else:
             break
     if carry==1:
         digits.insert(0,1)
+
+    if(digits[0]!=9):
+        digits[0]=digits[0]+1
+        carry=0
 
           
 
