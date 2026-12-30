@@ -16,6 +16,10 @@ else:
             carry=1
             digits[i]=0
 
+        elif(digits[i]!=9):
+            carry=1
+            digits[i]=digits[i]+carry
+
         else:
             carry=0
             break
