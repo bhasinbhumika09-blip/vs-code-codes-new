@@ -13,9 +13,11 @@ def fun(digits):
    
 
     else:
-        if(digits[n]==9):
-            digits[n]=0
-            digits[n-1]=digits[n-1]+1
+        if(digits[n-1]==9):
+            digits[n-1]=0
+            for i in range (n,-1):
+                digits[n-2]=digits[n-2]+1
+                
             print(digits)
 
 fun(digits)
