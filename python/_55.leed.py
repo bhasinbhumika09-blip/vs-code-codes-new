@@ -13,7 +13,7 @@ if(digits[n-1]!=9):
 else:
     # def fun (digits):
     for i in range (n-1,-1,-1):
-        if(digits[i]==9 or digits[i]==10):
+        if(digits[i]==9):
             digits[i]=0
             carry=1
             digits[i-1]=digits[i-1]+carry
