@@ -16,8 +16,8 @@ else:
         if(digits[i]==9):
             digits[i]=0
             carry=1
-            digits[i-1]=digits[i-1]+carry
-          
+            digits[n-1-i]=digits[n-1-i]+carry
+            
 
 # fun(digits)
 print(digits)
