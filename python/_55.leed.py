@@ -4,18 +4,18 @@
 digits = [4,3,2,1]
 
 n=len(digits)
-d=[]
+
 def fun(digits):
-    for i in range (n,0):
-        if (digits[n]!=9):
-            digits[n]=digits[n]+1
-            d.append(digits[n])
+    if(digits[n]!=9):
+        digits[n]=digits[n]+1
+        print(digits)
 
-        else:
+    else:
+        for i in range (n,0):
             digits[n]=0
-            fun(n-1)
-            d.append(digits[n])
-            d.append(fun(n-1))
+            
 
-fun([4,3,2,1])
-print(d)
+    
+
+fun(digits)
+print(digits)
