@@ -3,19 +3,21 @@ digits = [9,9,9,9]
 # digits = [1,2,3]
 # digits = [9]
 n=len(digits)
-
-def fun(digits):
-    if(digits[n-1]!=9):
-        digits[n-1]=digits[n-1]+1
+carry=0
+# def fun(digits):
+if(digits[n-1]!=9):
+    digits[n-1]=digits[n-1]+1
+    carry=0
    
 
-    else:
-        if(digits[n-1]==9):
-            digits[n-1]=0
-            for i in range (n,-1):
-                digits[n-2]=digits[n-2]+1
-                
-            print(digits)
+else:
+    # def fun (digits):
+    for i in range (n-1,-1,-1):
+        if(digits[i]==9 or digits[i]==10):
+            digits[i]=0
+            carry=1
+            digits[i-1]=digits[i-1]+carry
+          
 
-fun(digits)
+# fun(digits)
 print(digits)
