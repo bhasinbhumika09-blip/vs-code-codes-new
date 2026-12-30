@@ -17,7 +17,8 @@ def fun(digits):
             if(digits[i]==9):
                 digits[i]=0
                 digits[i+1]=digits[i]+1
-                
+                print(digits)
+
 
     
 
