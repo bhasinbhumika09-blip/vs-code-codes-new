@@ -16,7 +16,13 @@ else:
             carry=1
             digits[i]=0
 
-            n=n+1
-            digits[-1]=0
+        else:
+            carry=0
+            break
+    if carry==1:
+        digits.insert(0,1)
+
+          
 
 print(digits)
+
