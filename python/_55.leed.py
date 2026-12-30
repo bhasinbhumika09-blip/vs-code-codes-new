@@ -22,9 +22,7 @@ else:
     if carry==1:
         digits.insert(0,1)
 
-    if(digits[0]!=9):
-        digits[0]=digits[0]+1
-        carry=0
+    
 
           
 
