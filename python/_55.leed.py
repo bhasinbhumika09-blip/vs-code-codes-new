@@ -16,7 +16,7 @@ else:
             carry=1
             digits[i]=0
 
-        
-
+            n=n+1
+            digits[-1]=0
 
 print(digits)
