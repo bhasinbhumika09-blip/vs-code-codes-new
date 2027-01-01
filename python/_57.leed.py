@@ -12,7 +12,6 @@
 # Explanation: F(3) = F(2) + F(1) = 1 + 1 = 2.
 
 
-n=int(input("Enter any number:"))
 
 def F(n):
     if n==0:
@@ -22,6 +21,8 @@ def F(n):
     else:
         F(n)=F(n)+F(n-1)
 
+n=int(input("Enter any number:"))
+print(F(n))
 
 
 
