@@ -12,7 +12,7 @@
 # Input: n = 3
 # Output: false
 
-n=9
+n=8
 found=False
 for i in range (1,n):
 
