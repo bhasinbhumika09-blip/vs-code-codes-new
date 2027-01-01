@@ -15,9 +15,16 @@
 n=int(input("Enter any number:"))
 
 def F(n):
-    F(0) = 0
-    F(1) = 1
-    F(n)=F(n)+F(n-1)
+    if n==0:
+        F(0) = 0
+    elif n==1:
+        F(1) = 1
+    else:
+        F(n)=F(n)+F(n-1)
+
+
+
+
 
 
 
