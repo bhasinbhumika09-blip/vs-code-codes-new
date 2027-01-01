@@ -12,14 +12,15 @@
 # Input: n = 3
 # Output: false
 
-n=16
+n=9
 for i in range (1,n):
     if (i**2==n):
         print(True)
-        continue
+        pass
     else:
         print(False)
-        
+        continue
+
 
 
 
