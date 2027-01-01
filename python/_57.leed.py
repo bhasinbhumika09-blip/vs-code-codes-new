@@ -19,7 +19,7 @@ def F(n):
     elif n==1:
         return 1
     else:
-        F(n)=F(n)+F(n-1)
+        return F(n-1)+F(n-2)
 
 n=int(input("Enter any number:"))
 print(F(n))
