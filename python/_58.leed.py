@@ -14,3 +14,20 @@
 # 2. 1 step + 2 steps
 # 3. 2 steps + 1 step
 
+
+n=3
+a=1
+b=2
+x=0
+y=0
+z=0
+for i in range (0,n):
+    if (a*n == n):
+        x=a
+    elif( {a*i + b*(n-i)} == n):
+        print("b")
+
+    else:
+        print("c")
+
+    
