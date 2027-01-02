@@ -16,3 +16,15 @@ nums = [1,3,2]
 n=len(nums)
 
 
+inc = True
+dec = True
+
+for i in range(len(nums)-1):
+
+    if nums[i] > nums[i+1]:
+        inc = False
+
+    if nums[i] < nums[i+1]:
+        dec = False
+        
+print(inc or dec ) 
