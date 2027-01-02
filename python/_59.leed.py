@@ -13,9 +13,6 @@
 
 
 nums = [1,3,2]
-n=len(nums)
-
-
 inc = True
 dec = True
 
