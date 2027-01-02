@@ -9,3 +9,5 @@
 # Output: 0
 # Explanation: The altitudes are [0,-4,-7,-9,-10,-6,-3,-1]. The highest is 0.
  
+gain = [-5,1,5,0,-7]
+n=len(gain)
