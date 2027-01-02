@@ -20,11 +20,13 @@ for i in range (0,n):
 
 i=0
 j=1
-for i in range (len(a)-1):
-    for j in range (len(a)):
-        if(a[i]>a[j]):
-         
+
+
+for i in range(len(a)-1):
+    for j in range(i+1, len(a)):
+        if a[i] < a[j]:
             a[i], a[j] = a[j], a[i]
+
 
 
 
