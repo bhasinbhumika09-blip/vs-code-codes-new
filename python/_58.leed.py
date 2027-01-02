@@ -11,3 +11,12 @@
  
 gain = [-5,1,5,0,-7]
 n=len(gain)
+a=[0]
+sum=0
+for i in range (0,n):
+    sum = sum + gain[i]
+    a.append(sum)
+
+print(a)
+
+
