@@ -9,7 +9,7 @@
 # Output: 0
 # Explanation: The altitudes are [0,-4,-7,-9,-10,-6,-3,-1]. The highest is 0.
  
-gain = [-5,1,5,0,-7]
+gain = [-4,-3,-2,-1,4,3,2]
 n=len(gain)
 a=[0]
 sum=0
@@ -17,15 +17,15 @@ for i in range (0,n):
     sum = sum + gain[i]
     a.append(sum)
 
-print(a)
+
 i=0
 j=1
 for i in range (len(a)-1):
     for j in range (len(a)):
         if(a[i]>a[j]):
-            a[i]=a[j]
-        
-        elif(a[i]<a[j]):
-            pass
-        
-print(a)
+         
+            a[i], a[j] = a[j], a[i]
+
+
+
+print(a[0])
