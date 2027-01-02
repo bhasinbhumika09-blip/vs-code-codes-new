@@ -18,5 +18,14 @@ for i in range (0,n):
     a.append(sum)
 
 print(a)
-
-
+i=0
+j=1
+for i in range (len(a)-1):
+    for j in range (len(a)):
+        if(a[i]>a[j]):
+            a[i]=a[j]
+        
+        elif(a[i]<a[j]):
+            pass
+        
+print(a)
